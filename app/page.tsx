@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-const RESUME_HREF = "/files/Gwyneth%20Christine%20M.%20Pen%CC%83a%20Resume.pdf";
+const RESUME_HREF = "/files/Gwyneth_Pena_Resume.pdf";
 
 const experience = [
   {
